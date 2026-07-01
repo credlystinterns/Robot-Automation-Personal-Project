@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Robot Framework results
+log.html
+report.html
+output.xml
+
+# IDE
+.idea/
+.vscode/
